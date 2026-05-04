@@ -1,7 +1,11 @@
 
 
-Víctima Router Atacante
-192.168.1.53 192.168.1.1 192.168.1.34
+Víctima
+192.168.1.53 
+Router 
+192.168.1.1
+Atacante
+192.168.1.34
 
 En este tp se uso ettercap. El primer paso fue escanear los host de la red. El segundo paso
 es seleccionar arp poisoning en la herramienta. El tercer paso es ver los host, seleccionar
@@ -20,7 +24,9 @@ Victima
 <img width="758" height="549" alt="image" src="https://github.com/user-attachments/assets/8ede8601-d34c-4b07-84f1-d8b494ebf344" />
 
 Atacante
-<img width="857" height="224" alt="image" src="https://github.com/user-attachments/assets/283dddfc-496b-42db-8929-482240e5a21b" />
+<img width="655" height="176" alt="image" src="https://github.com/user-attachments/assets/c663cdd9-fee9-4020-b783-2e64a073ee22" />
+<img width="1683" height="91" alt="image" src="https://github.com/user-attachments/assets/62573f11-2809-49b2-b7bf-8fda7778cfa7" />
+
 
 Se puede ver un cambio en la MAC del router que fue cambiado por la MAC del atacante.
 Podemos concluir que este ataque es efectivo para recolectar información luego de un
